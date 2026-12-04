@@ -1,0 +1,202 @@
+/* =========================
+   MAP PAGE
+========================= */
+
+.map-page {
+    padding-top: 80px;
+}
+
+/* Page Hero */
+.page-hero {
+    min-height: 280px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    background:
+        radial-gradient(circle at 20% 30%, rgba(0, 168, 214, 0.15), transparent 40%),
+        linear-gradient(135deg, #eef5ff, #f7f9fc);
+
+    padding: 60px 20px;
+}
+
+.page-hero-content {
+    max-width: 800px;
+}
+
+.page-label {
+    color: #1264d8;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.page-hero h1 {
+    font-size: clamp(36px, 6vw, 58px);
+    color: #101c32;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.page-hero-content > p:last-child {
+    color: #1264d8;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 5px;
+}
+
+/* Common Section */
+.map-section,
+.facility-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 90px 30px;
+}
+
+.map-section .section-heading,
+.facility-section .section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.map-section .section-heading > span,
+.facility-section .section-heading > span {
+    display: block;
+    color: #1264d8;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.map-section .section-heading h2,
+.facility-section .section-heading h2 {
+    color: #101c32;
+    font-size: clamp(25px, 4vw, 36px);
+    margin-bottom: 15px;
+}
+
+.map-section .section-heading p,
+.facility-section .section-heading p {
+    color: #68758a;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Map Container */
+.map-container {
+    width: 100%;
+    min-height: 450px;
+    background: #eef3fa;
+    border-radius: 24px;
+    overflow: hidden;
+    border: 1px solid #e1e8f2;
+}
+
+.map-placeholder {
+    min-height: 450px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    background:
+        linear-gradient(45deg, transparent 48%, rgba(18, 100, 216, 0.04) 49%, rgba(18, 100, 216, 0.04) 51%, transparent 52%),
+        linear-gradient(-45deg, transparent 48%, rgba(18, 100, 216, 0.04) 49%, rgba(18, 100, 216, 0.04) 51%, transparent 52%);
+
+    background-size: 35px 35px;
+}
+
+.map-placeholder span {
+    color: #1264d8;
+    font-size: 42px;
+    font-weight: 800;
+    letter-spacing: 5px;
+    margin-bottom: 15px;
+}
+
+.map-placeholder p {
+    color: #101c32;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.map-placeholder small {
+    color: #8490a3;
+    font-size: 12px;
+}
+
+/* Facility List */
+.facility-section {
+    padding-top: 20px;
+}
+
+.facility-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.facility-card {
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid #e8edf5;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(16, 28, 50, 0.04);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.facility-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(16, 28, 50, 0.09);
+}
+
+.facility-card h3 {
+    color: #1264d8;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.facility-card p {
+    color: #68758a;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    .map-page {
+        padding-top: 65px;
+    }
+
+    .page-hero {
+        min-height: 220px;
+        padding: 45px 20px;
+    }
+
+    .map-section,
+    .facility-section {
+        padding: 65px 20px;
+    }
+
+    .map-container,
+    .map-placeholder {
+        min-height: 300px;
+        border-radius: 16px;
+    }
+
+    .facility-list {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .facility-card {
+        padding: 24px;
+    }
+
+}

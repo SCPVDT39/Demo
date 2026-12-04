@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ステージ発表 | 三木高校 釜城祭 2027</title>
+
+    <meta name="theme-color" content="#1264d8">
+    <link rel="manifest" href="../manifest.json">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/animation.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/pages/stage.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <a href="../index.html" class="logo">
+            <span>三木高校</span>
+            <span>釜城祭</span>
+            <span>2027</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="メニューを開く"
+            aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav" id="nav">
+            <a href="../index.html">HOME</a>
+            <a href="map.html">MAP</a>
+            <a href="programs.html">PROGRAMS</a>
+            <a href="stage.html" class="active">STAGE</a>
+            <a href="news.html">NEWS</a>
+        </nav>
+    </header>
+
+
+    <!-- Main -->
+    <main class="stage-page">
+
+        <!-- Page Hero -->
+        <section class="page-hero">
+            <div class="page-hero-content">
+                <p class="page-label">SPECIAL PERFORMANCE</p>
+                <h1>STAGE PROGRAM</h1>
+                <p>ステージ発表</p>
+            </div>
+        </section>
+
+
+        <!-- Introduction -->
+        <section class="stage-intro">
+            <p class="section-label">LIVE PERFORMANCE</p>
+            <h2>ステージを楽しもう。</h2>
+            <p>
+                クラスによる劇をを開催します。
+                お気に入りの発表を見つけてみよう！
+            </p>
+        </section>
+
+
+        <!-- Schedule -->
+        <section class="stage-schedule">
+
+            <div class="section-heading">
+                <p class="section-label">TIME TABLE</p>
+                <h2>ステージスケジュール</h2>
+                <p>発表の時間と出演する組を確認できます。</p>
+            </div>
+
+            <!-- Day Selector -->
+            <div class="stage-day-selector">
+                <button class="stage-day-button active" data-day="1">
+                    DAY 1
+                    <span>1日目</span>
+                </button>
+
+                <button class="stage-day-button" data-day="2">
+                    DAY 2
+                    <span>2日目</span>
+                </button>
+            </div>
+
+
+            <!-- Schedule List -->
+            <div class="stage-list">
+
+                <!-- DAY 1 -->
+                <article class="stage-item" data-day="1">
+                    <div class="stage-time">
+                        <span>09:30</span>
+                        <small>START</small>
+                    </div>
+
+                    <div class="stage-info">
+                        <span class="stage-category">MUSIC</span>
+                        <h3>2-3</h3>
+                        <p>○○○○</p>
+                        <span class="stage-venue">📍 体育館ステージ</span>
+                    </div>
+                </article>
+
+
+                <article class="stage-item" data-day="1">
+                    <div class="stage-time">
+                        <span>10:30</span>
+                        <small>START</small>
+                    </div>
+
+                    <div class="stage-info">
+                        <span class="stage-category">DANCE</span>
+                        <h3>2‐1</h3>
+                        <p>○○○○</p>
+                        <span class="stage-venue">📍 体育館ステージ</span>
+                    </div>
+                </article>
+
+
+                <article class="stage-item" data-day="1">
+                    <div class="stage-time">
+                        <span>13:00</span>
+                        <small>START</small>
+                    </div>
+
+                    <div class="stage-info">
+                        <span class="stage-category">CLASS</span>
+                        <h3>2-2</h3>
+                        <p>○○○○</p>
+                        <span class="stage-venue">📍 体育館ステージ</span>
+                    </div>
+                </article>
+
+
+                <!-- DAY 2 -->
+                <article class="stage-item" data-day="2" hidden>
+                    <div class="stage-time">
+                        <span>09:30</span>
+                        <small>START</small>
+                    </div>
+
+                    <div class="stage-info">
+                        <span class="stage-category">MUSIC</span>
+                        <h3>2-4</h3>
+                        <p>○○○○</p>
+                        <span class="stage-venue">📍 体育館ステージ</span>
+                    </div>
+                </article>
+
+
+                <article class="stage-item" data-day="2" hidden>
+                    <div class="stage-time">
+                        <span>11:00</span>
+                        <small>START</small>
+                    </div>
+
+                    <div class="stage-info">
+                        <span class="stage-category">DANCE</span>
+                        <h3>2-5</h3>
+                        <p>○○○○</p>
+                        <span class="stage-venue">📍 体育館ステージ</span>
+                    </div>
+                </article>
+
+
+                <article class="stage-item" data-day="2" hidden>
+                    <div class="stage-time">
+                        <span>13:30</span>
+                        <small>START</small>
+                    </div>
+
+                    <div class="stage-info">
+                        <span class="stage-category">FINAL</span>
+                        <h3>エンディング</h3>
+                        <p>閉会イベント</p>
+                        <span class="stage-venue">📍 体育館ステージ</span>
+                    </div>
+                </article>
+
+            </div>
+
+            <p class="stage-note">
+                ※ 現在表示されている内容はデモ用の仮データです。
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <h2>三木高校 釜城祭 2027</h2>
+            <p>文化祭を、もっと楽しく。</p>
+            <small>&copy; 2027 三木高校 釜城祭</small>
+        </div>
+    </footer>
+
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+        <a href="../index.html">HOME</a>
+        <a href="map.html">MAP</a>
+        <a href="programs.html">PROGRAM</a>
+        <a href="stage.html" class="active">STAGE</a>
+        <a href="news.html">NEWS</a>
+    </nav>
+
+
+    <!-- JavaScript -->
+    <script src="../js/main.js" defer></script>
+    <script src="../js/pages/stage.js" defer></script>
+
+</body>
+</html>

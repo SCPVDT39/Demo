@@ -1,0 +1,274 @@
+/* =========================
+   PROGRAMS PAGE
+========================= */
+
+.programs-page {
+    padding-top: 80px;
+}
+
+/* Schedule Section */
+
+.schedule-section,
+.program-info-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 90px 30px;
+}
+
+.schedule-section .section-heading,
+.program-info-section .section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.schedule-section .section-heading > span,
+.program-info-section .section-heading > span {
+    display: block;
+    color: #1264d8;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.schedule-section .section-heading h2,
+.program-info-section .section-heading h2 {
+    color: #101c32;
+    font-size: clamp(25px, 4vw, 36px);
+    margin-bottom: 15px;
+}
+
+.schedule-section .section-heading p,
+.program-info-section .section-heading p {
+    color: #68758a;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Day Selector */
+
+.schedule-day {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.day-button {
+    min-width: 120px;
+    padding: 13px 25px;
+    border: 1px solid #dce5f2;
+    border-radius: 30px;
+    background: #ffffff;
+    color: #68758a;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.day-button:hover {
+    border-color: #1264d8;
+    color: #1264d8;
+}
+
+.day-button.active {
+    background: #1264d8;
+    border-color: #1264d8;
+    color: #ffffff;
+    box-shadow: 0 6px 18px rgba(18, 100, 216, 0.2);
+}
+
+/* Schedule List */
+
+.schedule-list {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.schedule-item {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 22px;
+    align-items: stretch;
+}
+
+.schedule-item[hidden] {
+    display: none;
+}
+
+.schedule-time {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #eef5ff;
+    border-radius: 16px;
+    padding: 20px 10px;
+    color: #1264d8;
+}
+
+.schedule-time span {
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.schedule-time small {
+    font-size: 12px;
+    margin-top: 5px;
+    color: #68758a;
+}
+
+.schedule-content {
+    padding: 25px 30px;
+    background: #ffffff;
+    border: 1px solid #e8edf5;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(16, 28, 50, 0.04);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.schedule-content:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 30px rgba(16, 28, 50, 0.08);
+}
+
+.schedule-category {
+    display: inline-block;
+    color: #1264d8;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+
+.schedule-content h3 {
+    color: #101c32;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.schedule-content p {
+    color: #68758a;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.schedule-location {
+    display: inline-block;
+    color: #1264d8;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* Schedule Note */
+
+.schedule-note {
+    text-align: center;
+    color: #8995a8;
+    font-size: 12px;
+    margin-top: 30px;
+}
+
+/* Program Information */
+
+.program-info-section {
+    padding-top: 30px;
+}
+
+.program-info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.program-info-card {
+    background: #ffffff;
+    border: 1px solid #e8edf5;
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 8px 25px rgba(16, 28, 50, 0.04);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.program-info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(16, 28, 50, 0.09);
+}
+
+.program-info-card > span {
+    display: block;
+    color: #00a8d6;
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+.program-info-card h3 {
+    color: #101c32;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.program-info-card p {
+    color: #68758a;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .programs-page {
+        padding-top: 65px;
+    }
+
+    .schedule-section,
+    .program-info-section {
+        padding: 65px 20px;
+    }
+
+    .schedule-day {
+        gap: 8px;
+    }
+
+    .day-button {
+        min-width: 105px;
+        padding: 12px 20px;
+    }
+
+    .schedule-item {
+        grid-template-columns: 80px 1fr;
+        gap: 12px;
+    }
+
+    .schedule-time {
+        padding: 15px 5px;
+    }
+
+    .schedule-time span {
+        font-size: 16px;
+    }
+
+    .schedule-content {
+        padding: 20px;
+    }
+
+    .schedule-content h3 {
+        font-size: 17px;
+    }
+
+    .program-info-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .program-info-card {
+        padding: 25px;
+    }
+
+}

@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>プログラム | 三木高校 釜城祭 2027</title>
+
+    <meta name="description" content="三木高校 釜城祭 2027のプログラム・タイムスケジュール">
+
+    <meta name="theme-color" content="#1264d8">
+
+    <link rel="manifest" href="../manifest.json">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/animation.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/pages/programs.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+
+        <a href="../index.html" class="logo">
+            <span class="logo-main">三木高校</span>
+            <span class="logo-sub">釜城祭 2027</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="メニューを開く" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav" id="nav">
+            <a href="../index.html">HOME</a>
+            <a href="map.html">MAP</a>
+            <a href="programs.html" class="active">PROGRAMS</a>
+            <a href="stage.html">STAGE</a>
+            <a href="news.html">NEWS</a>
+        </nav>
+
+    </header>
+
+
+    <!-- Main -->
+    <main class="programs-page">
+
+        <!-- Page Hero -->
+        <section class="page-hero">
+
+            <div class="page-hero-content">
+                <p class="page-label">FESTIVAL SCHEDULE</p>
+                <h1>プログラム</h1>
+                <p>PROGRAMS</p>
+            </div>
+
+        </section>
+
+
+        <!-- Schedule -->
+        <section class="schedule-section">
+
+            <div class="section-heading">
+                <span>TIME SCHEDULE</span>
+                <h2>タイムスケジュール</h2>
+                <p>文化祭当日の予定を確認できます。</p>
+            </div>
+
+            <!-- Day Selector -->
+            <div class="schedule-day">
+
+                <button class="day-button active" data-day="1">
+                    DAY 1
+                </button>
+
+                <button class="day-button" data-day="2">
+                    DAY 2
+                </button>
+
+            </div>
+
+
+            <!-- Schedule List -->
+            <div class="schedule-list" id="scheduleList">
+
+                <!-- DAY 1 -->
+                <div class="schedule-item" data-day="1">
+
+                    <div class="schedule-time">
+                        <span>09:00</span>
+                        <small>09:30</small>
+                    </div>
+
+                    <div class="schedule-content">
+                        <span class="schedule-category">OPENING</span>
+                        <h3>開会式</h3>
+                        <p>文化祭のスタートを飾る開会式です。</p>
+                        <span class="schedule-location">場所：体育館</span>
+                    </div>
+
+                </div>
+
+
+                <div class="schedule-item" data-day="1">
+
+                    <div class="schedule-time">
+                        <span>10:00</span>
+                        <small>12:00</small>
+                    </div>
+
+                    <div class="schedule-content">
+                        <span class="schedule-category">EXHIBITION</span>
+                        <h3>クラス企画・展示</h3>
+                        <p>1年生の各クラスによる企画や展示を楽しめます。</p>
+                        <span class="schedule-location">場所：各教室</span>
+                    </div>
+
+                </div>
+
+
+                <div class="schedule-item" data-day="1">
+
+                    <div class="schedule-time">
+                        <span>13:00</span>
+                        <small>15:00</small>
+                    </div>
+
+                    <div class="schedule-content">
+                        <span class="schedule-category">STAGE</span>
+                        <h3>ステージ発表</h3>
+                        <p>2年生の各クラスによるさまざまな団体によるステージ発表です。</p>
+                        <span class="schedule-location">場所：体育館</span>
+                    </div>
+
+                </div>
+
+
+                <!-- DAY 2 -->
+                <div class="schedule-item" data-day="2" hidden>
+
+                    <div class="schedule-time">
+                        <span>09:00</span>
+                        <small>09:30</small>
+                    </div>
+
+                    <div class="schedule-content">
+                        <span class="schedule-category">OPENING</span>
+                        <h3>2日目開始</h3>
+                        <p>文化祭2日目が始まります。</p>
+                        <span class="schedule-location">場所：各会場</span>
+                    </div>
+
+                </div>
+
+
+                <div class="schedule-item" data-day="2" hidden>
+
+                    <div class="schedule-time">
+                        <span>10:00</span>
+                        <small>12:00</small>
+                    </div>
+
+                    <div class="schedule-content">
+                        <span class="schedule-category">CLASS PROJECT</span>
+                        <h3>クラス企画</h3>
+                        <p>1年生の各クラスの企画を楽しめます。</p>
+                        <span class="schedule-location">場所：各教室・校内</span>
+                    </div>
+
+                </div>
+
+
+                <div class="schedule-item" data-day="2" hidden>
+
+                    <div class="schedule-time">
+                        <span>13:00</span>
+                        <small>15:00</small>
+                    </div>
+
+                    <div class="schedule-content">
+                        <span class="schedule-category">CLOSING</span>
+                        <h3>閉会式</h3>
+                        <p>文化祭の締めくくりとなる閉会式です。</p>
+                        <span class="schedule-location">場所：体育館</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <p class="schedule-note">
+                ※ 現在表示されている内容はデモ用の仮データです。
+            </p>
+
+        </section>
+
+
+        <!-- Contents -->
+        <section class="program-info-section">
+
+            <div class="section-heading">
+                <span>PROGRAM GUIDE</span>
+                <h2>企画案内</h2>
+                <p>文化祭で開催される企画を紹介します。</p>
+            </div>
+
+            <div class="program-info-grid">
+
+                <div class="program-info-card">
+                    <span>01</span>
+                    <h3>クラス企画</h3>
+                    <p>1年生の各クラスによる展示や催し物。</p>
+                </div>
+
+                <div class="program-info-card">
+                    <span>02</span>
+                    <h3>ステージ発表</h3>
+                    <p>2年生による体育館で行われる劇。</p>
+                </div>
+
+                <div class="program-info-card">
+                    <span>03</span>
+                    <h3>模擬店</h3>
+                    <p>3年生の各クラスによる飲食・販売企画。</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>三木高校 釜城祭 2027</p>
+        <small>Special Website Demo</small>
+    </footer>
+
+
+    <!-- Mobile Navigation -->
+    <nav class="bottom-nav">
+
+        <a href="../index.html">
+            <span>⌂</span>
+            <small>HOME</small>
+        </a>
+
+        <a href="map.html">
+            <span>⌖</span>
+            <small>MAP</small>
+        </a>
+
+        <a href="programs.html" class="active">
+            <span>▤</span>
+            <small>PROGRAMS</small>
+        </a>
+
+        <a href="stage.html">
+            <span>♫</span>
+            <small>STAGE</small>
+        </a>
+
+        <a href="news.html">
+            <span>♢</span>
+            <small>NEWS</small>
+        </a>
+
+    </nav>
+
+
+    <!-- JavaScript -->
+    <script src="../js/main.js" defer></script>
+    <script src="../js/pages/programs.js" defer></script>
+
+</body>
+
+</html>

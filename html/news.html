@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>お知らせ | 三木高校 釜城祭 2027</title>
+
+    <meta name="theme-color" content="#1264d8">
+    <link rel="manifest" href="../manifest.json">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/animation.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/pages/news.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <a href="../index.html" class="logo">
+            <span class="logo-main">三木高校</span>
+            <span class="logo-sub">釜城祭 2027</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="メニューを開く"
+            aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav" id="nav">
+            <a href="../index.html">HOME</a>
+            <a href="map.html">MAP</a>
+            <a href="programs.html">PROGRAMS</a>
+            <a href="stage.html">STAGE</a>
+            <a href="news.html" class="active">NEWS</a>
+        </nav>
+    </header>
+
+
+    <!-- Main -->
+    <main class="news-page">
+
+        <!-- Page Hero -->
+        <section class="page-hero">
+            <div class="page-hero-content">
+                <p class="page-label">LATEST INFORMATION</p>
+                <h1>NEWS</h1>
+                <p>お知らせ・最新情報</p>
+            </div>
+        </section>
+
+
+        <!-- Introduction -->
+        <section class="news-intro">
+            <p class="section-label">INFORMATION</p>
+            <h2>文化祭の最新情報をチェック。</h2>
+            <p>
+                開催に関するお知らせや変更情報など、
+                文化祭に関する最新情報を掲載します。
+            </p>
+        </section>
+
+
+        <!-- News List -->
+        <section class="news-section">
+
+            <div class="section-heading">
+                <p class="section-label">ALL INFORMATION</p>
+                <h2>お知らせ一覧</h2>
+            </div>
+
+
+            <!-- Category Filter -->
+            <div class="news-filter">
+
+                <button class="news-filter-button active" data-category="all">
+                    ALL
+                </button>
+
+                <button class="news-filter-button" data-category="important">
+                    IMPORTANT
+                </button>
+
+                <button class="news-filter-button" data-category="update">
+                    UPDATE
+                </button>
+
+                <button class="news-filter-button" data-category="event">
+                    EVENT
+                </button>
+
+            </div>
+
+
+            <!-- News Items -->
+            <div class="news-list">
+
+                <article class="news-item" data-category="important">
+
+                    <div class="news-meta">
+                        <span class="news-category important">IMPORTANT</span>
+                        <time datetime="2027-05-01">2027.05.01</time>
+                    </div>
+
+                    <h3>文化祭特設サイトを公開しました。</h3>
+
+                    <p>
+                        MIKI FESTIVAL 2027の特設サイトを公開しました。
+                        開催情報やプログラムなどを随時更新していきます。
+                    </p>
+
+                </article>
+
+
+                <article class="news-item" data-category="update">
+
+                    <div class="news-meta">
+                        <span class="news-category update">UPDATE</span>
+                        <time datetime="2027-05-05">2027.05.05</time>
+                    </div>
+
+                    <h3>会場マップを更新しました。</h3>
+
+                    <p>
+                        文化祭当日の会場マップを掲載しました。
+                        各施設の場所を確認できます。
+                    </p>
+
+                </article>
+
+
+                <article class="news-item" data-category="event">
+
+                    <div class="news-meta">
+                        <span class="news-category event">EVENT</span>
+                        <time datetime="2027-05-10">2027.05.10</time>
+                    </div>
+
+                    <h3>ステージ発表の予定を掲載しました。</h3>
+
+                    <p>
+                        ステージ発表の出演予定とスケジュールを公開しました。
+                        当日の予定をチェックしてみてください。
+                    </p>
+
+                </article>
+
+
+                <article class="news-item" data-category="update">
+
+                    <div class="news-meta">
+                        <span class="news-category update">UPDATE</span>
+                        <time datetime="2027-05-15">2027.05.15</time>
+                    </div>
+
+                    <h3>プログラム情報を更新しました。</h3>
+
+                    <p>
+                        各企画の情報を更新しました。
+                        詳細はプログラムページをご確認ください。
+                    </p>
+
+                </article>
+
+
+                <article class="news-item" data-category="important">
+
+                    <div class="news-meta">
+                        <span class="news-category important">IMPORTANT</span>
+                        <time datetime="2027-05-20">2027.05.20</time>
+                    </div>
+
+                    <h3>ご来場の皆様へのお願い</h3>
+
+                    <p>
+                        ご来場の際は、会場内の案内や注意事項を
+                        ご確認いただきますようお願いいたします。
+                    </p>
+
+                </article>
+
+            </div>
+
+            <p class="news-note">
+                ※ 現在表示されている内容はデモ用の仮データです。
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <h2>三木高校 釜城祭 2027</h2>
+            <p>文化祭を、もっと楽しく。</p>
+            <small>&copy; 2027 三木高校 釜城祭</small>
+        </div>
+    </footer>
+
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+        <a href="../index.html">HOME</a>
+        <a href="map.html">MAP</a>
+        <a href="programs.html">PROGRAM</a>
+        <a href="stage.html">STAGE</a>
+        <a href="news.html" class="active">NEWS</a>
+    </nav>
+
+
+    <!-- JavaScript -->
+    <script src="../js/main.js" defer></script>
+    <script src="../js/pages/news.js" defer></script>
+
+</body>
+</html>

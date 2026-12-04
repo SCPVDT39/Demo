@@ -1,0 +1,325 @@
+/* =========================
+   STAGE PAGE
+========================= */
+
+.stage-page {
+    padding-top: 80px;
+}
+
+/* Page Hero */
+
+.stage-page .page-hero {
+    min-height: 320px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    background:
+        radial-gradient(circle at 80% 20%, rgba(0, 168, 214, 0.2), transparent 35%),
+        linear-gradient(135deg, #e8f3ff, #f5faff);
+
+    padding: 60px 20px;
+}
+
+.page-hero-content h1 {
+    font-family: "Outfit", sans-serif;
+    font-size: clamp(2.5rem, 7vw, 4.5rem);
+    font-weight: 800;
+    color: #101c32;
+    margin: 12px 0;
+    letter-spacing: 2px;
+}
+
+.page-hero-content p:last-child {
+    color: #52647c;
+    font-size: 1rem;
+}
+
+.page-label {
+    color: #1264d8;
+    font-family: "Outfit", sans-serif;
+    font-weight: 700;
+    letter-spacing: 3px;
+    font-size: 0.8rem;
+}
+
+
+/* Introduction */
+
+.stage-intro {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 90px 25px 70px;
+    text-align: center;
+}
+
+.stage-intro h2 {
+    font-size: clamp(1.6rem, 4vw, 2.2rem);
+    color: #101c32;
+    margin: 15px 0;
+}
+
+.stage-intro > p:last-child {
+    color: #68778b;
+    line-height: 2;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.stage-intro .section-label,
+.section-label {
+    color: #1264d8;
+    font-family: "Outfit", sans-serif;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+
+/* Schedule */
+
+.stage-schedule {
+    background: #f7f9fc;
+    padding: 80px 25px 100px;
+}
+
+.stage-schedule .section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.stage-schedule .section-heading h2 {
+    color: #101c32;
+    font-size: clamp(1.5rem, 4vw, 2rem);
+    margin: 12px 0;
+}
+
+.stage-schedule .section-heading > p:last-child {
+    color: #68778b;
+    font-size: 0.9rem;
+}
+
+
+/* Day Selector */
+
+.stage-day-selector {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.stage-day-button {
+    width: 150px;
+    padding: 15px 20px;
+
+    border: 2px solid #dce5f0;
+    border-radius: 14px;
+
+    background: #ffffff;
+    color: #52647c;
+
+    font-family: "Outfit", sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.stage-day-button span {
+    display: block;
+    font-family: sans-serif;
+    font-size: 0.75rem;
+    font-weight: 400;
+    margin-top: 5px;
+}
+
+.stage-day-button:hover {
+    border-color: #1264d8;
+}
+
+.stage-day-button.active {
+    background: #1264d8;
+    border-color: #1264d8;
+    color: #ffffff;
+    box-shadow: 0 8px 20px rgba(18, 100, 216, 0.2);
+}
+
+
+/* Stage List */
+
+.stage-list {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.stage-item {
+    display: flex;
+    align-items: stretch;
+    gap: 25px;
+
+    background: #ffffff;
+    border-radius: 16px;
+
+    padding: 25px;
+    margin-bottom: 18px;
+
+    box-shadow: 0 5px 20px rgba(20, 40, 70, 0.04);
+    border: 1px solid #edf1f6;
+
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.stage-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(20, 40, 70, 0.08);
+}
+
+
+/* Time */
+
+.stage-time {
+    min-width: 95px;
+    border-right: 1px solid #e6edf5;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.stage-time span {
+    color: #1264d8;
+    font-family: "Outfit", sans-serif;
+    font-size: 1.4rem;
+    font-weight: 800;
+}
+
+.stage-time small {
+    color: #9aa8b8;
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    margin-top: 5px;
+}
+
+
+/* Information */
+
+.stage-info {
+    flex: 1;
+}
+
+.stage-category {
+    display: inline-block;
+    background: #eaf3ff;
+    color: #1264d8;
+
+    font-family: "Outfit", sans-serif;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.stage-info h3 {
+    color: #101c32;
+    font-size: 1.2rem;
+    margin: 10px 0 5px;
+}
+
+.stage-info p {
+    color: #68778b;
+    font-size: 0.9rem;
+    margin-bottom: 12px;
+}
+
+.stage-venue {
+    color: #8997a8;
+    font-size: 0.8rem;
+}
+
+
+/* Note */
+
+.stage-note {
+    max-width: 850px;
+    margin: 25px auto 0;
+    color: #9aa8b8;
+    font-size: 0.8rem;
+    text-align: center;
+}
+
+
+/* Hidden */
+
+.stage-item[hidden] {
+    display: none;
+}
+
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .stage-page {
+        padding-top: 65px;
+    }
+
+    .stage-page .page-hero {
+        min-height: 250px;
+    }
+
+    .stage-intro {
+        padding: 65px 22px 55px;
+    }
+
+    .stage-schedule {
+        padding: 65px 18px 80px;
+    }
+
+    .stage-day-button {
+        width: 130px;
+    }
+
+    .stage-item {
+        gap: 15px;
+        padding: 20px 15px;
+    }
+
+    .stage-time {
+        min-width: 75px;
+    }
+
+    .stage-time span {
+        font-size: 1.15rem;
+    }
+
+    .stage-info h3 {
+        font-size: 1.05rem;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .stage-item {
+        gap: 10px;
+        padding: 16px 12px;
+    }
+
+    .stage-time {
+        min-width: 65px;
+    }
+
+    .stage-time span {
+        font-size: 1rem;
+    }
+
+    .stage-day-button {
+        width: 115px;
+    }
+
+}

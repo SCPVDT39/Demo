@@ -1,0 +1,55 @@
+/* =========================
+   Scroll Reveal Animation
+   About / Contents only
+========================= */
+
+/* JavaScriptが動いていない場合も表示する */
+.reveal {
+    opacity: 1;
+    transform: none;
+}
+
+/* アニメーション開始前 */
+.js-enabled .about .reveal,
+.js-enabled .contents .reveal {
+    opacity: 0;
+    transform: translateY(40px);
+
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* 表示時 */
+.js-enabled .about .reveal.is-visible,
+.js-enabled .contents .reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* コンテンツカードを少しずつ表示 */
+.js-enabled .contents .content-card:nth-child(1) {
+    transition-delay: 0.1s;
+}
+
+.js-enabled .contents .content-card:nth-child(2) {
+    transition-delay: 0.2s;
+}
+
+.js-enabled .contents .content-card:nth-child(3) {
+    transition-delay: 0.3s;
+}
+
+.js-enabled .contents .content-card:nth-child(4) {
+    transition-delay: 0.4s;
+}
+
+/* 動きを減らす設定が有効な場合 */
+@media (prefers-reduced-motion: reduce) {
+    .js-enabled .about .reveal,
+    .js-enabled .contents .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
